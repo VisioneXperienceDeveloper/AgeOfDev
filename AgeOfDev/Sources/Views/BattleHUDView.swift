@@ -125,9 +125,9 @@ struct BattleHUDView: View {
             }
             .frame(height: 8)
         }
-        .padding(.horizontal, 10)
-        .padding(.vertical, 6)
-        .frame(maxWidth: 195)
+        .padding(.horizontal, 8)
+        .padding(.vertical, 5)
+        .frame(maxWidth: 158)
         .background(Color.black.opacity(0.68))
         .overlay(RoundedRectangle(cornerRadius: 10).stroke(color.opacity(0.45), lineWidth: 1))
         .clipShape(RoundedRectangle(cornerRadius: 10))
@@ -142,6 +142,8 @@ struct BattleHUDView: View {
                 .font(.system(size: 12, weight: .black, design: .monospaced))
                 .foregroundStyle(.white)
         }
+        .lineLimit(1)
+        .fixedSize(horizontal: true, vertical: false)
     }
 
     private func camButton(_ label: String, _ norm: CGFloat) -> some View {
@@ -150,6 +152,8 @@ struct BattleHUDView: View {
         } label: {
             Text(label)
                 .font(.system(size: 10, weight: .bold))
+                .lineLimit(1)
+                .fixedSize(horizontal: true, vertical: false)
                 .padding(.horizontal, 6)
                 .padding(.vertical, 4)
                 .background(Color.white.opacity(0.14))

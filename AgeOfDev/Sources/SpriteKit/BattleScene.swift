@@ -71,7 +71,7 @@ final class BattleScene: SKScene {
     // Battlefield geometry
     let worldWidth: CGFloat = 2300
     let worldHeight: CGFloat = 620
-    let groundY: CGFloat = 155
+    let groundY: CGFloat = 220
     let playerBaseX: CGFloat = 145
     let enemyBaseX: CGFloat = 2155
 
@@ -121,7 +121,7 @@ final class BattleScene: SKScene {
             addChild(cam)
             camera = cam
         }
-        cam.position = CGPoint(x: min(worldWidth * 0.28, size.width * 0.55), y: worldHeight * 0.48)
+        cam.position = CGPoint(x: min(worldWidth * 0.28, size.width * 0.55), y: 295)
 
         bindViewModel()
         rebuildWorld()

@@ -113,6 +113,81 @@ final class GameViewModel: ObservableObject {
 
     // MARK: - Match Lifecycle
 
+    func runDemoSequenceIfRequested() {
+        guard CommandLine.arguments.contains("-demoPlay") else { return }
+        Task { @MainActor [weak self] in
+            // 1. Show title screen briefly
+            try? await Task.sleep(nanoseconds: 1_800_000_000)
+            guard let self else { return }
+            self.startNewGame(difficulty: .senior)
+            self.playerGold = 240
+            self.specialCooldownRemaining = 0
+
+            // 2. Era 1: Spawn melee, ranged, tank + build turret
+            try? await Task.sleep(nanoseconds: 700_000_000)
+            let era1Units = Era.punchCard.units
+            self.enqueueUnit(era1Units[0])
+            self.enqueueUnit(era1Units[1])
+            self.enqueueUnit(era1Units[2])
+            self.selectedTab = .turrets
+            if let t0 = Era.punchCard.turrets.first {
+                self.playerGold += Double(t0.cost)
+                self.buildTurret(t0)
+            }
+            try? await Task.sleep(nanoseconds: 600_000_000)
+            self.selectedTab = .units
+            self.onJumpCamera?(0.42)
+
+            // 3. Let Era 1 clash happen, then fire Era 1 Special
+            try? await Task.sleep(nanoseconds: 3_500_000_000)
+            self.triggerSpecial()
+
+            // 4. Evolve to Era 2 (Terminal & C) + spawn Kernel Penguin Cavalry
+            try? await Task.sleep(nanoseconds: 2_600_000_000)
+            self.playerXP = Era.punchCard.evolveCostXP + 20
+            self.playerGold += 400
+            self.onJumpCamera?(0.15)
+            self.evolveEra()
+            let era2Units = Era.terminalC.units
+            self.enqueueUnit(era2Units[0])
+            self.enqueueUnit(era2Units[1])
+            self.enqueueUnit(era2Units[2])
+
+            // 5. Pan to frontline battle
+            try? await Task.sleep(nanoseconds: 1_500_000_000)
+            self.onJumpCamera?(0.52)
+
+            // 6. Evolve to Era 4 (Cloud & MSA) + Docker & K8s + Friday 5PM Special
+            try? await Task.sleep(nanoseconds: 3_000_000_000)
+            self.playerXP = Era.terminalC.evolveCostXP + 50
+            self.evolveEra()
+            self.playerXP = Era.webDotCom.evolveCostXP + 50
+            self.evolveEra()
+            self.playerGold += 1900
+            let era4Units = Era.cloudMSA.units
+            self.enqueueUnit(era4Units[0])
+            self.enqueueUnit(era4Units[1])
+            self.enqueueUnit(era4Units[2])
+            self.specialCooldownRemaining = 0
+            try? await Task.sleep(nanoseconds: 1_400_000_000)
+            self.triggerSpecial()
+
+            // 7. Evolve to Era 5 (AI Singularity) + AGI Mech + sudo rm -rf /
+            try? await Task.sleep(nanoseconds: 2_800_000_000)
+            self.playerXP = Era.cloudMSA.evolveCostXP + 100
+            self.evolveEra()
+            self.playerGold += 4500
+            let era5Units = Era.aiSingularity.units
+            self.enqueueUnit(era5Units[0])
+            self.enqueueUnit(era5Units[1])
+            self.enqueueUnit(era5Units[2])
+            self.onJumpCamera?(0.68)
+            try? await Task.sleep(nanoseconds: 1_600_000_000)
+            self.specialCooldownRemaining = 0
+            self.triggerSpecial()
+        }
+    }
+
     func startNewGame(difficulty: Difficulty) {
         self.difficulty = difficulty
         self.isPaused = false

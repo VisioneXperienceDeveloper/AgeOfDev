@@ -24,6 +24,7 @@ struct ContentView: View {
                 s.scaleMode = .aspectFill
                 s.viewModel = viewModel
                 scene = s
+                viewModel.runDemoSequenceIfRequested()
             }
         }
     }
