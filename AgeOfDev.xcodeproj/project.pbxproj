@@ -1,0 +1,319 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000010000000000000001 /* AgeOfDevApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000001 /* AgeOfDevApp.swift */; };
+		B10000020000000000000001 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000020000000000000001 /* GameModels.swift */; };
+		B10000030000000000000001 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000030000000000000001 /* GameViewModel.swift */; };
+		B10000040000000000000001 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000040000000000000001 /* AudioManager.swift */; };
+		B10000050000000000000001 /* NodeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000050000000000000001 /* NodeFactory.swift */; };
+		B10000060000000000000001 /* BattleScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000060000000000000001 /* BattleScene.swift */; };
+		B10000070000000000000001 /* TitleMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000070000000000000001 /* TitleMenuView.swift */; };
+		B10000080000000000000001 /* BattleHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000080000000000000001 /* BattleHUDView.swift */; };
+		B10000090000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000090000000000000001 /* ContentView.swift */; };
+		B10000100000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F10000100000000000000001 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000010000000000000001 /* AgeOfDev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AgeOfDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F10000010000000000000001 /* AgeOfDevApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgeOfDevApp.swift; sourceTree = "<group>"; };
+		F10000020000000000000001 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		F10000030000000000000001 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		F10000040000000000000001 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		F10000050000000000000001 /* NodeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeFactory.swift; sourceTree = "<group>"; };
+		F10000060000000000000001 /* BattleScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleScene.swift; sourceTree = "<group>"; };
+		F10000070000000000000001 /* TitleMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleMenuView.swift; sourceTree = "<group>"; };
+		F10000080000000000000001 /* BattleHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleHUDView.swift; sourceTree = "<group>"; };
+		F10000090000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F10000100000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F10000110000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000001 /* AgeOfDev */,
+				G10000990000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000010000000000000001 /* AgeOfDev */ = {
+			isa = PBXGroup;
+			children = (
+				G10000020000000000000001 /* Sources */,
+				F10000100000000000000001 /* Assets.xcassets */,
+				F10000110000000000000001 /* Info.plist */,
+			);
+			path = AgeOfDev;
+			sourceTree = "<group>";
+		};
+		G10000020000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000001 /* AgeOfDevApp.swift */,
+				G10000030000000000000001 /* Models */,
+				G10000040000000000000001 /* Engine */,
+				G10000050000000000000001 /* SpriteKit */,
+				G10000060000000000000001 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		G10000030000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F10000020000000000000001 /* GameModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10000040000000000000001 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				F10000030000000000000001 /* GameViewModel.swift */,
+				F10000040000000000000001 /* AudioManager.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		G10000050000000000000001 /* SpriteKit */ = {
+			isa = PBXGroup;
+			children = (
+				F10000050000000000000001 /* NodeFactory.swift */,
+				F10000060000000000000001 /* BattleScene.swift */,
+			);
+			path = SpriteKit;
+			sourceTree = "<group>";
+		};
+		G10000060000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F10000070000000000000001 /* TitleMenuView.swift */,
+				F10000080000000000000001 /* BattleHUDView.swift */,
+				F10000090000000000000001 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10000990000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000010000000000000001 /* AgeOfDev.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000010000000000000001 /* AgeOfDev */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10000020000000000000001 /* Build configuration list for PBXNativeTarget "AgeOfDev" */;
+			buildPhases = (
+				S10000010000000000000001 /* Sources */,
+				D10000010000000000000001 /* Frameworks */,
+				R10000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AgeOfDev;
+			productName = AgeOfDev;
+			productReference = A10000010000000000000001 /* AgeOfDev.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T10000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = C10000010000000000000001 /* Build configuration list for PBXProject "AgeOfDev" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ko,
+				en,
+				Base,
+			);
+			mainGroup = G00000010000000000000001;
+			productRefGroup = G10000990000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000010000000000000001 /* AgeOfDev */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000100000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000010000000000000001 /* AgeOfDevApp.swift in Sources */,
+				B10000020000000000000001 /* GameModels.swift in Sources */,
+				B10000030000000000000001 /* GameViewModel.swift in Sources */,
+				B10000040000000000000001 /* AudioManager.swift in Sources */,
+				B10000050000000000000001 /* NodeFactory.swift in Sources */,
+				B10000060000000000000001 /* BattleScene.swift in Sources */,
+				B10000070000000000000001 /* TitleMenuView.swift in Sources */,
+				B10000080000000000000001 /* BattleHUDView.swift in Sources */,
+				B10000090000000000000001 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		X10000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		X10000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		X10000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AgeOfDev/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ageofdev.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		X10000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AgeOfDev/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ageofdev.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C10000010000000000000001 /* Build configuration list for PBXProject "AgeOfDev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X10000010000000000000001 /* Debug */,
+				X10000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C10000020000000000000001 /* Build configuration list for PBXNativeTarget "AgeOfDev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				X10000030000000000000001 /* Debug */,
+				X10000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P10000010000000000000001 /* Project object */;
+}
